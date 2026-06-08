@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/carolinalc/Desktop/Northcoders/CarosRecordShop/obj/Debug/net8.0/scopedcss/projectbundle/CarosRecordShop.bundle.scp.css",
+      "PackagePath": "staticwebassets/CarosRecordShop.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/carolinalc/Desktop/Northcoders/CarosRecordShop/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/carolinalc/Desktop/Northcoders/CarosRecordShop/wwwroot/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/carolinalc/Desktop/Northcoders/CarosRecordShop/wwwroot/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/carolinalc/Desktop/Northcoders/CarosRecordShop/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.CarosRecordShop.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.CarosRecordShop.props",
+      "PackagePath": "build\\CarosRecordShop.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.CarosRecordShop.props",
+      "PackagePath": "buildMultiTargeting\\CarosRecordShop.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.CarosRecordShop.props",
+      "PackagePath": "buildTransitive\\CarosRecordShop.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
